@@ -1016,10 +1016,6 @@ export function AlertsPhase({ data, onDataChange, onZoomToLocation, onAddAIConte
                 <label className="text-white mb-1 block">Incident Categories</label>
                 <p className="caption text-white">Security Threat, Maritime Incident</p>
               </div>
-              <div>
-                <label className="text-white mb-1 block">Initial Situation Report</label>
-                <p className="caption text-white">Unidentified vessel detected approaching restricted maritime zone near Sector New York AOR. Vessel is non-responsive to radio hails on VHF Channel 16. Coast Guard Cutter Vessel 001 has been diverted to intercept. Strike Team Alpha placed on standby for potential boarding operations. All units maintain heightened readiness posture until situation is resolved.</p>
-              </div>
               <div className="grid grid-cols-2 gap-4">
                 <div>
                   <div className="flex items-center gap-1.5 mb-1">
