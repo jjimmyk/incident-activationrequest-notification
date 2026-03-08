@@ -1039,10 +1039,6 @@ export function AlertsPhase({ data, onDataChange, onZoomToLocation, onAddAIConte
                   <label className="text-white mb-1 block">AORs</label>
                   <p className="caption text-white">Sector New York, Sector Long Island Sound</p>
                 </div>
-                <div className="col-span-2">
-                  <label className="text-white mb-1 block">Responsible Unit</label>
-                  <p className="caption text-white">Cutter Vessel 001, Strike Team Alpha, Division Bravo</p>
-                </div>
               </div>
               <div className="pt-2">
                 <p className="caption text-white font-medium">Your Position: Logistics Section Chief</p>
